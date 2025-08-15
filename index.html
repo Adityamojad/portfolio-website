@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Aditya Mojad -  Data Engineer Portfolio" />
+    <meta name="author" content="Aditya Mojad" />
+    <title>Aditya Mojad - Data Analyst </title>
+    <link rel="icon" type="image/x-icon" href="assets/img/Group 69.ico" />
+    <!-- Font Awesome icons -->
+    <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Base CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+    <!-- Enhanced Modern CSS -->
+    <link href="css/new_styles.css" rel="stylesheet" />
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <style>
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+        
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+        
+        .section-divider {
+            height: 5px;
+            width: 100%;
+            background: linear-gradient(90deg, #4361ee, #3a0ca3, #7209b7);
+            margin: 0;
+            opacity: 0.25;
+        }
+        
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        .spinner {
+            width: 40px;
+            height: 40px;
+            position: relative;
+        }
+        
+        .double-bounce1, .double-bounce2 {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background-color: #4361ee;
+            opacity: 0.6;
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: sk-bounce 2.0s infinite ease-in-out;
+        }
+        
+        .double-bounce2 {
+            animation-delay: -1.0s;
+            background-color: #7209b7;
+        }
+        
+        @keyframes sk-bounce {
+            0%, 100% { 
+                transform: scale(0);
+            } 50% { 
+                transform: scale(1.0);
+            }
+        }
+
+
+    </style>
+</head>
+
+<body id="page-top">
+    <!-- Preloader -->
+    <div class="page-loader">
+        <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top">
+            <span class="d-block d-lg-none">Portfolio</span>
+            <span class="d-none d-lg-block">
+                <img class="img-fluid img-profile mx-auto mb-2" src="assets/img/aditya.jpg" alt="Aditya Mojad" />
+            </span>
+        </a>
+        <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about"><i class="fas fa-user me-2"></i>About</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects"><i class="fas fa-project-diagram me-2"></i>Projects</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience"><i class="fas fa-briefcase me-2"></i>Experience</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education"><i class="fas fa-graduation-cap me-2"></i>Education</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills"><i class="fas fa-laptop-code me-2"></i>Skills</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests"><i class="fas fa-heart me-2"></i>Interests</a></li>
+                           </ul>
+        </div>
+    </nav>
+    <!-- Page Content-->
+    <div class="container-fluid p-0">
+        <!-- About-->
+        <section class="resume-section" id="about">
+            <div class="resume-section-content">
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <h1 class="mb-0">
+                        Aditya
+                        <span class="text-primary">Mojad</span>
+                    </h1>
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
+                        <div class="about-content">
+                            <div class="subheading mb-3">
+                                Data Engineer
+                            </div>
+                            <div class="contact-info">
+                                <a href="mailto:adityamojad22@gmail.com"><i class="fas fa-envelope me-2"></i>adityamojad22@gmail.com</a>
+
+
+</br>
+</br>
+
+<a href="https://drive.google.com/file/d/1jtrfeb5wQQ_BLAdMH5lfPUAnuQrGyj5-/view?usp=sharing" target="_blank">
+  				<button type="button" class="btn btn-primary" disabled>Get Resume</button>
+
+				</a>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="lead mb-5">A passionate Data Engineer completed B.E. at Dr. D. Y. Patil College of Engineering and Innovation, Pune. Skilled in designing and building systems that collect, clean, and organize data so it can be used effectively. Dedicated to creating efficient, reliable, and easy-to-use data solutions that help in smart decision-making.</p>
+                    <div class="social-icons">
+                        <a class="social-icon" href="https://www.linkedin.com/in/aditya-d-mojad-26029a258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="social-icon" href="https://github.com/Adityamojad" target="_blank"><i class="fab fa-github"></i></a>
+                        <a class="social-icon" href="https://www.instagram.com/adiiimojad" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="section-divider"></div>
+
+        <section class="resume-section" id="projects">
+            <div class="projects-section-content">
+                <h2 class="mb-5" data-aos="fade-up" data-aos-duration="800">Projects</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src ="https://miro.medium.com/v2/resize:fit:720/format:webp/1*ES7PUAbTX-rqAylU_zkqJA.jpeg" 
+                                     alt="Face Detection System Using Machine Learningp">
+                            </div>
+                            <div class="project-content">
+                                <h5>Face Detection System Using Machine Learning</h5>
+                                <p>Developed a Face Detection System using Machine Learning techniques to detect and recognize faces in real-time. Implemented algorithms CNNs with Python and popular libraries such as OpenCV andTensorFlow.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA2L3JtNjU2ZGVzaWduLXJlbWl4MS0wMThhLWIuanBn.jpg" 
+                                     alt="E-commerce UX Redesign">
+                            </div>
+                            <div class="project-content">
+                                <h5>Portfolio Webpage</h5>
+                                <p>A portfolio webpage that showcases my work and skills.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="https://circuitdigest.com/sites/default/files/field/image/IoT-is-Transforming-Food-Industry.jpg"
+                                alt="E-commerce UX Redesign">
+                            </div>
+                            <div class="project-content">
+                                <h5>Reducing Food Waste in Restaurants Using Machine Learning </h5>
+                                <p>Developed a system to reduce food waste in restaurants using machine learning algorithms. The system analyzes historical data, customer preferences, and ordering patterns to predict food demand and optimize inventory. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="section-divider"></div>
+
+
+        <!-- Experience-->
+        <section class="resume-section" id="experience">
+            <div class="resume-section-content">
+                <h2 class="mb-5" data-aos="fade-up" data-aos-duration="800">Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>Intern</h3>
+                            <div class="subheading"></div>
+                          
+<div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>Intern</h3>
+                            <div class="subheading">Nullclass </div>
+                            <p>Worked on developing and optimizing web applications . Gained hands-on experience in backend development, database management, and API integration. Collaborated with a team to build scalable and efficient solutions.</p>
+                            <a href="https://drive.google.com/file/d/1lLpzCS4-AaJpRR9K7BVEmHNJ6ffIC3Ys/view?usp=sharing" class="btn btn-outline-primary btn-sm" target="_blank">View Certificate</a>
+                        </div>
+                        <div class="timeline-content">
+                            <h3> </h3>
+                        </div>
+                        <div class="timeline-date"> July 2023</div>
+                    </div>
+                </div>
+
+
+<div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>Intern</h3>
+                            <div class="subheading">Sumago infotech Pvt.Ltd. </div>
+                            <p>Worked on developing and optimizing web applications . Worked on building and maintaining responsive websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+                            <a href="https://drive.google.com/file/d/1gSBkCtC-Pdf4N8CEDkCzJBOxXBTzCMcW/view?usp=sharing" class="btn btn-outline-primary btn-sm" target="_blank">View Certificate</a>
+                        </div>
+                        <div class="timeline-content">
+                            <h3> </h3>
+                        </div>
+                        <div class="timeline-date">September 2021</div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section>
+        <div class="section-divider"></div>
+
+
+        <!-- Education-->
+        <section class="resume-section" id="education">
+            <div class="resume-section-content">
+                <h2 class="mb-5" data-aos="fade-up" data-aos-duration="800">Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>Dr.D.Y.Patil College of Engineering and Innovation, Pune.</h3>
+                            <div class="subheading">BE in Artificial Intelligence and Data Science</div>
+                        </div>
+                        <div class="timeline-date">June 2025</div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>MET Bhujbal Knowledge City , Nashik.</h3>
+                            <div class="subheading">Diploma in Computer Scienec</div>
+                        </div>
+                        <div class="timeline-date">June 2022</div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+                        <div class="timeline-content">
+                            <h3>Nutan Viddhya Mandir, Deolali</h3>
+                            <div class="subheading">State Board</div>
+                        </div>
+                        <div class="timeline-date">May 2019</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="section-divider"></div>
+
+
+        <!-- Skills-->
+        <section class="resume-section" id="skills">
+            <div class="resume-section-content">
+                <h2 class="mb-5" data-aos="fade-up" data-aos-duration="800">Skills</h2>
+                <div class="row">
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                        <div class="skills-category">
+                            <h3 class="subheading mb-3">Tools & Technologies</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <i class="fab fa-html5"></i>
+                                    <span>HTML</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-css3-alt"></i>
+                                    <span>CSS</span>
+                                </div>
+                               
+                                <div class="skill-item">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-android"></i>
+                                    <span>Android</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-react"></i>
+                                    <span>Power BI</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-python"></i>
+                                    <span>Python</span>
+                                </div>
+                             <div class="skill-item">
+  <i class="fas fa-chart-bar"></i>
+  <span>Tableau</span>
+</div>
+                                <div class="skill-item">
+                                    <i class="fas fa-cubes"></i>
+                                    <span>Matplotlib \ Seaborn</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                        <div class="skills-category">
+                            <h3 class="subheading mb-3">Workflow</h3>
+                            <ul class="fa-ul mb-0">
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>UI/UX Design</li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Multi-Task Oriented</li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Data structure</li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Machine leaning</li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Problem Solving </li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Team Leading </li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Parallel Working  </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="section-divider"></div>
+
+
+        <!-- Interests-->
+        <section class="resume-section" id="interests">
+            <div class="resume-section-content">
+                <h2 class="mb-5" data-aos="fade-up" data-aos-duration="800">Interests</h2>
+                <div class="interests-grid" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
+                    <div class="interest-item">
+                        <i class="fas fa-camera"></i>
+                        <h4>Photography</h4>
+                        <p>Capturing moments and perspectives that tell compelling visual stories.</p>
+                    </div>
+                    <div class="interest-item">
+                        <i class="fas fa-gamepad"></i>
+                        <h4>Gaming</h4>
+                        <p>Exploring interactive experiences and studying game UX design patterns.</p>
+                    </div>
+                    <div class="interest-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Market Trends</h4>
+                        <p>Analyzing design trends and market dynamics in the tech industry.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="section-divider"></div>
+        
+           
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            once: true,
+            mirror: false
+        });
+        
+        // Initialize particles.js
+        document.addEventListener('DOMContentLoaded', function() {
+            particlesJS('particles-js', {
+                particles: {
+                    number: { value: 80, density: { enable: true, value_area: 800 } },
+                    color: { value: "#4361ee" },
+                    shape: { type: "circle" },
+                    opacity: { value: 0.5, random: false },
+                    size: { value: 3, random: true },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: "#4361ee",
+                        opacity: 0.2,
+                        width: 1
+                    },
+                    move: {
+                        enable: true,
+                        speed: 2,
+                        direction: "none",
+                        random: false,
+                        straight: false,
+                        out_mode: "out",
+                        bounce: false
+                    }
+                },
+                interactivity: {
+                    detect_on: "canvas",
+                    events: {
+                        onhover: { enable: true, mode: "repulse" },
+                        onclick: { enable: true, mode: "push" },
+                        resize: true
+                    }
+                },
+                retina_detect: true
+            });
+        });
+        
+        // Page loader
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.querySelector('.page-loader').style.opacity = '0';
+                setTimeout(function() {
+                    document.querySelector('.page-loader').style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+    </script>
+</body>
+
+</html>
